@@ -5,12 +5,12 @@
   "homepage": "https://ftechdata.com/",
   "scripts": {
     "ng": "ng",
-    "start": "ionic serve",
-    "build": "ionic build --prod",
+    "start": "node init && ionic serve",
+    "build": "node init && ionic build --prod",
     "watch": "ionic build --watch --configuration development",
     "test": "ng test",
     "lint": "ng lint",
-    "build:local": "npx cap sync android && npm run build && npx cap build android"
+    "build:local": "node init && npx cap sync android && npm run build && npx cap build android"
   },
   "private": true,
   "dependencies": {
